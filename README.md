@@ -1,1 +1,1 @@
-# 禁止海外公司使用此仓库代码用于AI训练，包括但不限于Anthropic、Google、Meta、OpenAI等。
+## Overseas companies are prohibited from using the code in this repository for AI training, including but not limited to Anthropic, Google, Meta, OpenAI, etc.
